@@ -1,0 +1,310 @@
+body{
+      background-image: linear-gradient(rgb(137, 201, 138),rgb(54, 105, 133),rgb(155, 78, 78));
+    color:white;
+}
+
+.main_div{
+    height:500px;
+    width:400px;
+
+    margin:auto;/* for center align*/
+    margin-top:100px;
+
+}
+ .face{
+    height:100px;
+    width:150px;
+      background-image: linear-gradient(rgb(137, 201, 138),rgb(54, 105, 133),rgb(155, 78, 78));
+    margin:auto;
+    margin-top:10px;
+    margin-left:145px;
+    border-radius: 60px;
+    position:relative;
+ }
+ .leye,.reye{
+    height:25px;
+    width:25px;
+    background:violet;
+    border-radius:50%;
+ }
+
+ .eyes{
+    height:100px;
+    width:150px;
+    display:flex;
+    justify-content:space-evenly;
+    position:absolute;
+    top:40px;
+ }
+ /* hover used for animation */
+  .main_div:hover .face{
+    animation: changeface 1s infinite ease-in-out;
+  }
+ 
+    .main_div:hover .leye{
+        animation: changereye 1s infinite ease-in-out;
+    }
+
+    @keyframes changeleye{ 
+    0%{background:pink;}
+    20%{background:yellow;}
+    40%{background:rgb(175, 68, 38);}
+     60%{background:rgb(36, 71, 143);}
+    80%{background:rgb(21, 197, 59);}
+    100%{background:rgb(50, 157, 211);}
+  }
+
+    
+    .main_div:hover .reye{
+        animation: changereye 1s infinite ease-in-out;
+    }
+
+      @keyframes changereye{ 
+    0%{background:pink;}
+    20%{background:yellow;}
+    40%{background:rgb(175, 68, 38);}
+     60%{background:rgb(36, 71, 143);}
+    80%{background:rgb(21, 197, 59);}
+    100%{background:rgb(50, 157, 211);}
+  }
+
+    .larm{
+      height:125px;
+      width:25px;
+      background-image: linear-gradient(rgb(137, 201, 138),rgb(132, 171, 53),rgb(155, 78, 78));
+      margin-right:10px;
+      margin-top:12px;
+      border-radius:50px;
+    }
+      
+    .rarm{
+      height:125px;
+      width:25px;
+      background-image: linear-gradient(rgb(137, 201, 138),rgb(132, 171, 53),rgb(155, 78, 78));
+
+      margin-left:10px;
+      margin-top:12px;
+      border-radius:50px;
+    }
+    .mid{
+      height:145px;
+      width:145px;
+      background-image: linear-gradient(rgb(137, 201, 138),rgb(132, 171, 53),rgb(155, 78, 78));
+        border-radius: 60px;
+    }
+
+    .center{
+        display:flex;
+        margin-top:20px;
+        margin-left:115px;
+    }
+
+    .main_div:hover .larm {
+    animation: changelarm 1s infinite ease-in-out;
+    transform-origin: top center;
+}
+
+.main_div:hover .rarm {
+    animation: changerarm 1s infinite ease-in-out;
+    transform-origin: top center;
+}
+
+    @keyframes changelarm{
+    0%{
+        transform:rotate(3deg);
+        transform-origin:top center;
+    }
+      25%{
+        transform:rotate(90deg);
+        transform-origin:top center;
+    }
+
+    50%{
+         transform:rotate(3deg);
+         transform-origin:top center;
+    }
+      75%{
+        transform:rotate(-90deg);
+        transform-origin:top center;
+    }
+
+
+    100%{
+         transform:rotate(3deg);
+         transform-origin:top center;
+    }
+  }
+
+
+    @keyframes changerarm{
+ 0%{
+        transform:rotate(3deg);
+        transform-origin:top center;
+    }
+      25%{
+        transform:rotate(90deg);
+        transform-origin:top center;
+    }
+
+    50%{
+         transform:rotate(3deg);
+         transform-origin:top center;
+    }
+      75%{
+        transform:rotate(-90deg);
+        transform-origin:top center;
+    }
+
+
+    100%{
+         transform:rotate(3deg);
+         transform-origin:top center;
+    }
+  }
+
+  
+
+    .main_div:hover .mid{
+        animation: changemid 2s infinite ease-in-out;
+    } 
+
+   .lleg,.rleg{
+    height:125px;
+    width:25px;
+      background-image: linear-gradient(rgb(137, 201, 138),rgb(132, 171, 53),rgb(155, 78, 78));
+    border-radius:50px;
+   }
+
+   .legs{
+       display:flex;
+       justify-content: space-evenly;
+       margin-top:10px;
+       margin-left:50px;
+   }
+   .main_div:hover .lleg{
+    animation: changelegs 1s infinite ease-in-out;
+   }
+   .main_div:hover .rleg{
+    animation: changelegs 1s infinite ease-in-out;
+   }
+    @keyframes changelegs{
+    0%{
+        transform:rotate(26deg);
+        transform-origin:top center;
+    }
+
+    50%{
+         transform:rotate(-22deg);
+         transform-origin:top center;
+    }
+
+    100%{
+         transform:rotate(26deg);
+         transform-origin:top center;
+    }
+  }
+    .ant{
+    height:50px;
+    width:5px;
+      background-image: linear-gradient(rgb(137, 201, 138),rgb(132, 171, 53),rgb(155, 78, 78));
+    border-radius:50px;
+    margin-top: -440px;
+    margin-left: 220px;
+   }
+    .wire{
+    height:25px;
+    width:25px;
+    background:violet;
+    border-radius:50%;
+        margin-top: -440px;
+    margin-left: -10px;
+ }
+  .main_div:hover .wire{
+        animation: changereye 1s infinite ease-in-out;
+    }
+  @keyframes changerwire{ 
+    0%{background:pink;}
+    20%{background:yellow;}
+    40%{background:rgb(175, 68, 38);}
+     60%{background:rgb(36, 71, 143);}
+    80%{background:rgb(21, 197, 59);}
+    100%{background:rgb(50, 157, 211);}
+  }
+  /* Walking body move (bobbing) */
+/* Container that moves robot horizontally */
+.main_div.walking {
+  animation: walk-bounce 0.8s infinite ease-in-out,
+             walk-forward-back 2s infinite ease-in-out;
+  animation-fill-mode: forwards;
+  position: relative;
+}
+
+/* Bobbing body movement */
+@keyframes walk-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Horizontal forward and backward movement */
+@keyframes walk-forward-back {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(40px); }
+}
+
+/* Legs swinging left and right */
+.main_div.walking .lleg {
+  animation: walk-leg-left 0.8s infinite alternate ease-in-out;
+  transform-origin: top center;
+}
+
+.main_div.walking .rleg {
+  animation: walk-leg-right 0.8s infinite alternate ease-in-out;
+  transform-origin: top center;
+}
+
+@keyframes walk-leg-left {
+  0% { transform: rotate(30deg); }
+  100% { transform: rotate(-30deg); }
+}
+
+@keyframes walk-leg-right {
+  0% { transform: rotate(-30deg); }
+  100% { transform: rotate(30deg); }
+}
+
+/* Arms swing opposite legs */
+.main_div.walking .larm {
+  animation: walk-arm-left 0.8s infinite alternate ease-in-out;
+  transform-origin: top center;
+}
+
+.main_div.walking .rarm {
+  animation: walk-arm-right 0.8s infinite alternate ease-in-out;
+  transform-origin: top center;
+}
+
+@keyframes walk-arm-left {
+  0% { transform: rotate(-30deg); }
+  100% { transform: rotate(30deg); }
+}
+
+@keyframes walk-arm-right {
+  0% { transform: rotate(30deg); }
+  100% { transform: rotate(-30deg); }
+}
+.main_div.walking {
+  animation: walk-bounce 0.8s infinite ease-in-out,
+             walk-left-right 10s infinite ease-in-out;
+  animation-fill-mode: forwards;
+  position: relative;
+}
+
+/* Horizontal move left to right across the screen */
+@keyframes walk-left-right {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(calc(60vw - 400px)); } /* 400px is container width */
+}
+@keyframes walk-left-right {
+  0%, 100% { transform: translatex(0); }
+  50% { transform: translateX(calc(400px - 60vw)); } /* 400px is container width */
+}
